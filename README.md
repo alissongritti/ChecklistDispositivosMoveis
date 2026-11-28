@@ -90,6 +90,6 @@ Novas dependências: `crypto` (hash do PIN), `pdf` e `printing` (relatório PDF)
 
 Salve as imagens em `docs/screenshots/`:
 
-| Pesquisa | Previsão | Gráfico | 
+| Agenda | Tarefas | Relatórios | Configurações 
 |---|---|---|---|
 | ![](docs/screenshots/agenda.jpeg) | ![](docs/screenshots/tarefas.jpeg) | ![](docs/screenshots/relatorio.jpeg) | ![](docs/screenshots/config.jpeg) |
