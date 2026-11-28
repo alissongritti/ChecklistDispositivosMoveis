@@ -1,27 +1,15 @@
 import 'package:flutter/material.dart';
-import 'features/servicos/presentation/screens/tela_login.dart';
+import 'package:intl/date_symbol_data_local.dart';
+import 'package:intl/intl.dart';
 
-void main() {
+import 'app.dart';
+import 'core/tema/tema_controller.dart';
+
+Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  runApp(const WorkLogApp());
-}
-
-class WorkLogApp extends StatelessWidget {
-  const WorkLogApp({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    return MaterialApp(
-      title: 'WorkLog & Rotina',
-      debugShowCheckedModeBanner: false,
-      theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(
-          seedColor: Colors.indigo,
-          brightness: Brightness.light,
-        ),
-        useMaterial3: true,
-      ),
-      home: const TelaLogin(),
-    );
-  }
+  await initializeDateFormatting('pt_BR');
+  Intl.defaultLocale = 'pt_BR';
+  // Carrega o tema salvo antes do primeiro frame, para não "piscar".
+  await temaController.carregar();
+  runApp(LucroCertoApp(tema: temaController));
 }

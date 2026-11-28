@@ -3,7 +3,7 @@
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
     <uses-permission android:name="android.permission.READ_CONTACTS" />
     <application
-        android:label="lucro_certo"
+        android:label="Lucro Certo"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity
@@ -48,6 +48,11 @@
         <intent>
         <action android:name="android.intent.action.VIEW" />
         <data android:scheme="https" />
+        </intent>
+
+        <intent>
+        <action android:name="android.intent.action.VIEW" />
+        <data android:scheme="tel" />
         </intent>
     </queries>
 </manifest>
