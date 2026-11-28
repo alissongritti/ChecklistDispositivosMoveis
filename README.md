@@ -92,4 +92,4 @@ Salve as imagens em `docs/screenshots/`:
 
 | Agenda | Tarefas | Relatórios | Configurações 
 |---|---|---|---|
-| ![](docs/screenshots/agenda.jpeg) | ![](docs/screenshots/tarefas.jpeg) | ![](docs/screenshots/relatorio.jpeg) | ![](docs/screenshots/config.jpeg) |
+| ![](docs/screenshots/agenda.jpg) | ![](docs/screenshots/tarefas.jpg) | ![](docs/screenshots/relatorio.jpg) | ![](docs/screenshots/config.jpg) |
