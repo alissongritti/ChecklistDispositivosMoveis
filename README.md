@@ -85,3 +85,11 @@ Novas dependências: `crypto` (hash do PIN), `pdf` e `printing` (relatório PDF)
 - Os dados não são criptografados e não há backup na nuvem (use o CSV).
 - Sem notificações/lembretes, tarefas recorrentes, clientes e metas.
 - O PIN protege contra curiosos, não contra quem tem acesso ao arquivo do banco.
+
+## Capturas de tela
+
+Salve as imagens em `docs/screenshots/`:
+
+| Pesquisa | Previsão | Gráfico | 
+|---|---|---|---|
+| ![](docs/screenshots/agenda.jpeg) | ![](docs/screenshots/tarefas.jpeg) | ![](docs/screenshots/relatorio.jpeg) | ![](docs/screenshots/config.jpeg) |
