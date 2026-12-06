@@ -1,6 +1,6 @@
 # Alunos:
-Alisson Franco Gritti
-João Pedro Souza dos Anjos
+- Alisson Franco Gritti
+- João Pedro Souza dos Anjos
 
 # Lucro Certo
 
