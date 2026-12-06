@@ -1,3 +1,7 @@
+# Alunos:
+Alisson Franco Gritti
+João Pedro Souza dos Anjos
+
 # Lucro Certo
 
 App Flutter para **prestadores de serviço** acompanharem tarefas, agenda e,
